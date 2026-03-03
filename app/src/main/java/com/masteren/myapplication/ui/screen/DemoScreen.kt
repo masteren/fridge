@@ -29,6 +29,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.lazy.grid.GridCells
@@ -57,6 +59,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLifecycleOwner
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat
 import coil.compose.AsyncImage
@@ -144,8 +147,34 @@ fun DemoScreen(
             ) {
                 Text("デモ認識", style = MaterialTheme.typography.headlineSmall)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Button(onClick = { demoViewModel.loadSamples() }) { Text("サンプル更新") }
-                    Button(onClick = { authViewModel.logout() }) { Text("ログアウト") }
+                    Button(
+                        onClick = { demoViewModel.loadSamples() },
+                        modifier = Modifier
+                            .height(36.dp)
+                            .widthIn(min = 0.dp),
+                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp)
+                    ) {
+                        Text(
+                            text = "サンプル更新",
+                            maxLines = 1,
+                            softWrap = false,
+                            fontSize = 12.sp
+                        )
+                    }
+                    Button(
+                        onClick = { authViewModel.logout() },
+                        modifier = Modifier
+                            .height(36.dp)
+                            .widthIn(min = 0.dp),
+                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp)
+                    ) {
+                        Text(
+                            text = "ログアウト",
+                            maxLines = 1,
+                            softWrap = false,
+                            fontSize = 12.sp
+                        )
+                    }
                 }
             }
 
