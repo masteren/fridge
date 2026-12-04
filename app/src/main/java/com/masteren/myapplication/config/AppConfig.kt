@@ -1,7 +1,7 @@
 package com.masteren.myapplication.config
 
 object AppConfig {
-    const val BASE_URL = "https://www.masteren.online/"
+    const val BASE_URL = "https://fridge.masteren.cloud/"
     const val GCLI_BASE_URL = "https://gcli.ggchan.dev/"
     // Demo only: do not hardcode secrets in production.
     const val GCLI_API_KEY = ""
