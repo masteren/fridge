@@ -6,7 +6,7 @@
 
 ## 日本語
 
-[食材・レシピ管理アプリ（ai-food-smallapp）](https://github.com/masteren/ai-food-smallapp)の Android 版クライアントです。Web 版と同じサーバー（<https://fridge.masteren.cloud/>）の JSON API を使い、写真からの食材認識・在庫管理・レシピの確認をスマホで行えます。
+[食材・レシピ管理アプリ（ai-food-smallapp）](https://github.com/masteren/ai-food-smallapp)の Android 版クライアントです。Web 版と同じサーバー（<https://fridge.masteren.cloud/>）の JSON API を使い、ログインして、写真からの食材認識と在庫の確認・登録をスマホで行えます（デモ画面あり）。
 
 - **言語・UI**：Kotlin / Jetpack Compose（Material 3、Navigation Compose）
 - **構成**：MVVM（`ui/` 画面、`viewmodel/`、`repository/`、`network/`、`model/`）
@@ -17,7 +17,7 @@ Android Studio でプロジェクトを開き、実機またはエミュレー�
 
 ## English
 
-The Android client for the [ingredient & recipe manager (ai-food-smallapp)](https://github.com/masteren/ai-food-smallapp). It uses the same server's JSON API as the web version (<https://fridge.masteren.cloud/>), so you can recognize ingredients from photos, manage the pantry and browse recipes on your phone.
+The Android client for the [ingredient & recipe manager (ai-food-smallapp)](https://github.com/masteren/ai-food-smallapp). It uses the same server's JSON API as the web version (<https://fridge.masteren.cloud/>), so after logging in you can recognize ingredients from photos and check and save your pantry on your phone (a demo screen is included).
 
 - **Language / UI**: Kotlin / Jetpack Compose (Material 3, Navigation Compose)
 - **Architecture**: MVVM (`ui/` screens, `viewmodel/`, `repository/`, `network/`, `model/`)
@@ -28,7 +28,7 @@ Open the project in Android Studio and run it on a device or emulator.
 
 ## 中文
 
-[食材・菜谱管理应用（ai-food-smallapp）](https://github.com/masteren/ai-food-smallapp)的 Android 客户端。和 Web 版使用同一台服务器（<https://fridge.masteren.cloud/>）的 JSON API，可以在手机上拍照识别食材、管理库存、查看菜谱。
+[食材・菜谱管理应用（ai-food-smallapp）](https://github.com/masteren/ai-food-smallapp)的 Android 客户端。和 Web 版使用同一台服务器（<https://fridge.masteren.cloud/>）的 JSON API，登录后可以在手机上拍照识别食材、查看和保存库存（另有演示页面）。
 
 - **语言・UI**：Kotlin / Jetpack Compose（Material 3、Navigation Compose）
 - **结构**：MVVM（`ui/` 页面、`viewmodel/`、`repository/`、`network/`、`model/`）
